@@ -3,7 +3,8 @@
 Prévia demonstrativa feita por Ian Kairo para apresentar à Braw Veículos (Groaíras – CE).
 As fotos foram recortadas dos posts do Instagram @braw.veiculos. Preços, km e anos das motos são ilustrativos.
 
-Site estático de um arquivo só (`index.html`), publicado pelo GitHub Pages.
+Site estático de um arquivo só (`index.html`), publicado pelo GitHub Pages em https://iankairo06-netizen.github.io/braw-previa/.
+`og.jpg` é a imagem que aparece quando o link é colado no WhatsApp.
 
 ## Como atualizar o estoque
 
